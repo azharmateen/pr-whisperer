@@ -1,0 +1,33 @@
+{
+  "name": "pr-whisperer",
+  "version": "1.0.0",
+  "description": "CLI that generates PR review summaries with AI-powered risk assessment",
+  "main": "dist/index.js",
+  "bin": {
+    "prw": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["pr", "code-review", "ai", "github", "cli", "risk-assessment"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@octokit/rest": "^21.0.0",
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "openai": "^4.70.0",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
