@@ -1,5 +1,8 @@
 # PR Whisperer
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 CLI that generates AI-powered PR review summaries with risk assessment. Analyze pull requests or local diffs, get structured feedback with risk scores, breaking change detection, and security analysis.
 
 ## Features
